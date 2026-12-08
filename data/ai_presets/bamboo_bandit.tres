@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="AiCharacterPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ai_character_preset.gd" id="1_6sain"]
+
+[resource]
+script = ExtResource("1_6sain")
+preset_id = &"bamboo_bandit"
+skin_id = &"bamboo_bandit"
+display_name = "青竹·疾风"
+short_name = "青竹"
+faction_id = &"budo"
+archetype_tag = "影索飞钩"
+summary_desc = "钢丝镖控线突进，瞬身与气海支撑高频钩杀。"
+weapon_id = &"wire"
+build_weights = {
+&"dodge": 3,
+&"move_speed": 3,
+&"stamina": 4
+}

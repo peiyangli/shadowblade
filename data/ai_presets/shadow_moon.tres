@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="AiCharacterPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ai_character_preset.gd" id="1_4cr0s"]
+
+[resource]
+script = ExtResource("1_4cr0s")
+preset_id = &"shadow_moon"
+skin_id = &"shadow_moon"
+display_name = "无名·残月"
+short_name = "无名"
+faction_id = &"shadow"
+archetype_tag = "疾风直刺"
+summary_desc = "直线镖高速突袭，高移速与破空劲压迫中轴。"
+weapon_id = &"straight"
+build_weights = {
+&"move_speed": 3,
+&"proj_speed": 4,
+&"stamina": 1,
+&"tempo": 2
+}

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AiCharacterPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ai_character_preset.gd" id="1_5d4od"]
+
+[resource]
+script = ExtResource("1_5d4od")
+archetype_tag = "修罗折影"
+summary_desc = "折影反弹镖配均衡攻防，擅打多折反射奇袭。"
+build_weights = {
+&"parry_window": 2,
+&"proj_speed": 3,
+&"stamina": 3,
+&"tempo": 2
+}

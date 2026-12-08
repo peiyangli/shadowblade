@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="MapDefinition" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/map_definition.gd" id="1_obtr1"]
+
+[resource]
+script = ExtResource("1_obtr1")
+map_id = &"shoji_manor"
+display_name = "鬼邸障子屋"
+subtitle = "暖烛榻榻米 · 一击破障"
+tactical_tag = "室内和室 · 对角出生 · 8扇可破坏纸门(重镖/蓄力穿杀)"
+theme_id = &"shoji_manor"
+sort_order = 20
+preview_image_path = "res://assets/textures/map_previews/shoji_manor.png"
+half_extent = 11.0
+half_size = Vector2(11, 11)
+circle_radius = 11.0
+obstacle_height = 2.3
+camera_size = 21.4
+outer_walls_reflective = false
+spawn_a = Vector2(-8.2, -8.2)
+spawn_b = Vector2(8.2, 8.2)
+altar_radius = 2.8
+obstacles = Array[Dictionary]([{
+"center": Vector2(-4.4, -4.4),
+"id": &"lacquer_nw",
+"kind": &"lacquer_post",
+"reflective": false,
+"size": Vector2(1, 1)
+}, {
+"center": Vector2(4.4, 4.4),
+"id": &"lacquer_se",
+"kind": &"lacquer_post",
+"reflective": false,
+"size": Vector2(1, 1)
+}, {
+"center": Vector2(4.4, -4.4),
+"id": &"lacquer_ne",
+"kind": &"lacquer_post",
+"reflective": false,
+"size": Vector2(1, 1)
+}, {
+"center": Vector2(-4.4, 4.4),
+"id": &"lacquer_sw",
+"kind": &"lacquer_post",
+"reflective": false,
+"size": Vector2(1, 1)
+}, {
+"center": Vector2(-4.4, 0),
+"id": &"copper_screen_w",
+"kind": &"copper_mirror",
+"reflective": true,
+"size": Vector2(0.75, 2.8)
+}, {
+"center": Vector2(4.4, 0),
+"id": &"copper_screen_e",
+"kind": &"copper_mirror",
+"reflective": true,
+"size": Vector2(0.75, 2.8)
+}])
+breakable_walls = Array[Dictionary]([{
+"center": Vector2(-4.4, -6.6),
+"id": &"shoji_nw_e",
+"kind": &"shoji_door",
+"size": Vector2(0.36, 3.4)
+}, {
+"center": Vector2(-6.6, -4.4),
+"id": &"shoji_nw_s",
+"kind": &"shoji_door",
+"size": Vector2(3.4, 0.36)
+}, {
+"center": Vector2(4.4, 6.6),
+"id": &"shoji_se_w",
+"kind": &"shoji_door",
+"size": Vector2(0.36, 3.4)
+}, {
+"center": Vector2(6.6, 4.4),
+"id": &"shoji_se_n",
+"kind": &"shoji_door",
+"size": Vector2(3.4, 0.36)
+}, {
+"center": Vector2(4.4, -6.6),
+"id": &"shoji_ne_w",
+"kind": &"shoji_door",
+"size": Vector2(0.36, 3.4)
+}, {
+"center": Vector2(6.6, -4.4),
+"id": &"shoji_ne_s",
+"kind": &"shoji_door",
+"size": Vector2(3.4, 0.36)
+}, {
+"center": Vector2(-4.4, 6.6),
+"id": &"shoji_sw_e",
+"kind": &"shoji_door",
+"size": Vector2(0.36, 3.4)
+}, {
+"center": Vector2(-6.6, 4.4),
+"id": &"shoji_sw_n",
+"kind": &"shoji_door",
+"size": Vector2(3.4, 0.36)
+}])
+item_spawn_points = Array[Dictionary]([{
+"label": "中庭正席",
+"pos": Vector2(0, 0)
+}, {
+"label": "东北内廊",
+"pos": Vector2(2.6, -2.6)
+}, {
+"label": "西南内廊",
+"pos": Vector2(-2.6, 2.6)
+}, {
+"label": "东北和室",
+"pos": Vector2(7.6, -7.6)
+}, {
+"label": "西南和室",
+"pos": Vector2(-7.6, 7.6)
+}])
+patrol_points = Array[Vector2]([Vector2(0, 0), Vector2(0, -7.4), Vector2(0, 7.4), Vector2(-9.6, 0), Vector2(9.6, 0), Vector2(-7.6, 7.6), Vector2(7.6, -7.6), Vector2(-9.6, -6), Vector2(9.6, 6)])

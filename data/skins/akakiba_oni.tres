@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="NinjaSkinDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ninja_skin_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+skin_id = &"akakiba_oni"
+unlocked_by_default = true
+display_name = "赤牙·修罗"
+title_tag = "血月恶鬼"
+subtitle = "双曲朱砂鬼角 · 锯齿赤铁修罗甲"
+faction_id = &"yokai"
+signature_weapon_id = &"ricochet"
+unlock_quest_id = &"quest_11_akakiba_oni"
+unlock_hint = "默认宿敌 · 击败赤牙后可选"
+cloth_dark_color = Color(0.14, 0.08, 0.09, 1.0)
+haori_color = Color(0.38, 0.11, 0.11, 1.0)
+accent_color = Color(0.88, 0.25, 0.19, 1.0)
+armor_color = Color(0.20, 0.15, 0.16, 1.0)
+trim_gold_color = Color(0.92, 0.64, 0.30, 1.0)
+hair_color = Color(0.12, 0.05, 0.05, 1.0)
+scarf_color = Color(0.82, 0.22, 0.18, 1.0)
+body_type = &"heavy"
+height_scale = 1.04
+width_scale = 1.12
+headgear_style = &"oni_horns"
+torso_style = &"oyoroi_armor"
+lower_style = &"tassets_kusazuri"
+shoulder_style = &"jagged_oni"
+back_prop_style = &"iron_halo"
+scarf_style = &"wide_scarf"

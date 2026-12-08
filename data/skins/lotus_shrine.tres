@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="NinjaSkinDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ninja_skin_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+skin_id = &"lotus_shrine"
+unlocked_by_default = true
+display_name = "白莲·巫女"
+title_tag = "残月神官"
+subtitle = "金莲冠饰黑长直 · 素白千早绯袴灵符"
+faction_id = &"mystic"
+signature_weapon_id = &"curve"
+unlock_quest_id = &"quest_19_lotus_shrine"
+unlock_hint = "试炼NPC · 残月神社击败「白莲」"
+cloth_dark_color = Color(0.56, 0.12, 0.14, 1.0)
+haori_color = Color(0.90, 0.89, 0.86, 1.0)
+accent_color = Color(0.88, 0.22, 0.24, 1.0)
+armor_color = Color(0.68, 0.16, 0.18, 1.0)
+trim_gold_color = Color(0.94, 0.78, 0.36, 1.0)
+skin_tone_color = Color(0.89, 0.80, 0.74, 1.0)
+hair_color = Color(0.06, 0.06, 0.08, 1.0)
+scarf_color = Color(0.08, 0.07, 0.10, 1.0)
+body_type = &"slender"
+height_scale = 0.96
+width_scale = 0.89
+headgear_style = &"lotus_shrine"
+torso_style = &"kimono_wrap"
+lower_style = &"wide_hakama"
+shoulder_style = &"wide_sleeves"
+back_prop_style = &"talisman_halo"
+scarf_style = &"long_hair"

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="AiCharacterPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ai_character_preset.gd" id="1_clxcl"]
+
+[resource]
+script = ExtResource("1_clxcl")
+preset_id = &"plague_crow"
+skin_id = &"plague_crow"
+display_name = "鸦医·白喙"
+short_name = "鸦医"
+faction_id = &"shadow"
+archetype_tag = "裂影暗算"
+summary_desc = "裂影十字镖中距爆裂封路，高弹速与充裕备弹。"
+weapon_id = &"split"
+build_weights = {
+&"ammo": 3,
+&"proj_size": 2,
+&"proj_speed": 3,
+&"tempo": 2
+}

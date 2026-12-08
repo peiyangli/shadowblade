@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="AiCharacterPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ai_character_preset.gd" id="1_43j41"]
+
+[resource]
+script = ExtResource("1_43j41")
+preset_id = &"lotus_shrine"
+skin_id = &"lotus_shrine"
+display_name = "白莲·巫女"
+short_name = "白莲"
+faction_id = &"mystic"
+archetype_tag = "白莲弧月"
+summary_desc = "弧月镖优雅绕柱控场，高移速与灵动闪避。"
+weapon_id = &"curve"
+build_weights = {
+&"dodge": 2,
+&"move_speed": 3,
+&"proj_speed": 2,
+&"tempo": 3
+}

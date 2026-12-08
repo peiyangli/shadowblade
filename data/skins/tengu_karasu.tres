@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="NinjaSkinDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ninja_skin_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+skin_id = &"tengu_karasu"
+unlocked_by_default = true
+display_name = "鸦天狗·墨羽"
+title_tag = "山林大天狗"
+subtitle = "赤面长鼻兜巾冠 · 漆黑天狗双羽翼"
+faction_id = &"yokai"
+signature_weapon_id = &"boomerang"
+unlock_quest_id = &"quest_13_tengu_karasu"
+unlock_hint = "试炼NPC · 朔风裂谷击败「鸦天狗」"
+cloth_dark_color = Color(0.07, 0.07, 0.09, 1.0)
+haori_color = Color(0.15, 0.13, 0.16, 1.0)
+accent_color = Color(0.88, 0.24, 0.20, 1.0)
+armor_color = Color(0.18, 0.16, 0.20, 1.0)
+trim_gold_color = Color(0.88, 0.68, 0.30, 1.0)
+hair_color = Color(0.05, 0.05, 0.07, 1.0)
+scarf_color = Color(0.14, 0.12, 0.16, 1.0)
+body_type = &"agile_hunch"
+height_scale = 1.03
+width_scale = 1.02
+headgear_style = &"tengu_karasu"
+torso_style = &"scale_haori"
+lower_style = &"wide_hakama"
+shoulder_style = &"wing_mantle"
+back_prop_style = &"tengu_wings"
+scarf_style = &"smoke_wisps"

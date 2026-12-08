@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="AiCharacterPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ai_character_preset.gd" id="1_4hvmv"]
+
+[resource]
+script = ExtResource("1_4hvmv")
+preset_id = &"tengu_karasu"
+skin_id = &"tengu_karasu"
+display_name = "鸦天狗·墨羽"
+short_name = "鸦天狗"
+archetype_tag = "天狗旋刃"
+summary_desc = "回旋月刃高速压境，大范围巨刃封锁退路。"
+weapon_id = &"boomerang"
+build_weights = {
+&"dodge": 2,
+&"move_speed": 2,
+&"proj_size": 3,
+&"proj_speed": 3
+}

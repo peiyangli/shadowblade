@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/weapon_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = &"split"
+display_name = "裂影十字镖"
+short_description = "3发途中再按E±90°裂刃 | Q聚力【六刃星爆】：耗至多2发绽裂6方向高速星爆（途中按E引爆）"
+is_melee = false
+speed = 12.5
+max_ammo = 3
+max_distance = 12.0
+is_split = true
+split_child_speed = 20.0
+split_child_distance = 6.5
+hold_effect_id = &"split_starburst"
+charge_time_sec = 0.45
+charge_max_hold_sec = 0.50
+accent_color = Color(0.86, 0.56, 0.96, 1)

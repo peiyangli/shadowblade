@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="AiCharacterPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ai_character_preset.gd" id="1_8n21d"]
+
+[resource]
+script = ExtResource("1_8n21d")
+preset_id = &"snow_kitsune"
+skin_id = &"snow_kitsune"
+display_name = "雪狐·幽冥"
+short_name = "雪狐"
+archetype_tag = "幽冥悬月"
+summary_desc = "悬月延时镖布阵控场，疾风步拉扯再瞬发突刺。"
+weapon_id = &"delay"
+build_weights = {
+&"ammo": 2,
+&"move_speed": 2,
+&"proj_speed": 3,
+&"tempo": 3
+}

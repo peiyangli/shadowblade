@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="AiCharacterPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ai_character_preset.gd" id="1_gwad8"]
+
+[resource]
+script = ExtResource("1_gwad8")
+preset_id = &"komuso_flute"
+skin_id = &"komuso_flute"
+display_name = "虚无僧·竹笼"
+short_name = "虚无僧"
+faction_id = &"mystic"
+archetype_tag = "禅雾虚无"
+summary_desc = "墨烟苦无大雾控场，高气海高弹反稳如磐石。"
+weapon_id = &"smoke"
+build_weights = {
+&"parry_window": 4,
+&"proj_size": 3,
+&"stamina": 3
+}

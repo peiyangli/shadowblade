@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="AiCharacterPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ai_character_preset.gd" id="1_mtn4h"]
+
+[resource]
+script = ExtResource("1_mtn4h")
+preset_id = &"ronin_kasa"
+skin_id = &"ronin_kasa"
+display_name = "孤笠·浪人"
+short_name = "孤笠"
+faction_id = &"budo"
+archetype_tag = "孤月绕柱"
+summary_desc = "弧月镖精准绕掩体击杀，兼具明镜止水稳守。"
+weapon_id = &"curve"
+build_weights = {
+&"move_speed": 2,
+&"parry_window": 3,
+&"proj_speed": 3,
+&"tempo": 2
+}

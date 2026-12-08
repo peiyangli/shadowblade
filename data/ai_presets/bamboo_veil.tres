@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="AiCharacterPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ai_character_preset.gd" id="1_5a8q8"]
+
+[resource]
+script = ExtResource("1_5a8q8")
+preset_id = &"bamboo_veil"
+skin_id = &"bamboo_veil"
+display_name = "烟雨·垂纱"
+short_name = "烟雨"
+faction_id = &"shadow"
+archetype_tag = "墨烟潜行"
+summary_desc = "墨烟苦无铺雾隐袭，巨刃扩雾兼顾明镜弹反。"
+weapon_id = &"smoke"
+build_weights = {
+&"move_speed": 2,
+&"parry_window": 3,
+&"proj_size": 3,
+&"stamina": 2
+}

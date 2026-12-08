@@ -1,0 +1,159 @@
+[gd_resource type="Resource" script_class="MapDefinition" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/map_definition.gd" id="1_ahle6"]
+
+[resource]
+script = ExtResource("1_ahle6")
+map_id = &"tenshu_terrace"
+display_name = "天守石阶台"
+subtitle = "双台高地 · 立体飞镖"
+tactical_tag = "2m双高台 · 真3D斜射 · 崖壁弹镖 · 飞钩上台"
+theme_id = &"terrace"
+sort_order = 55
+preview_image_path = "res://assets/textures/map_previews/tenshu_terrace.png"
+half_extent = 14.0
+half_size = Vector2(14, 11)
+circle_radius = 14.0
+camera_size = 24.8
+combat_camera_size = 17.8
+spawn_a = Vector2(-10.5, -8.2)
+spawn_b = Vector2(10.5, 8.2)
+altar_radius = 2.8
+obstacles = Array[Dictionary]([{
+"center": Vector2(2.8, -6.4),
+"id": &"valley_screen_n",
+"kind": &"reflective_stone",
+"reflective": true,
+"size": Vector2(2.2, 1)
+}, {
+"center": Vector2(-2.8, 6.4),
+"id": &"valley_screen_s",
+"kind": &"reflective_stone",
+"reflective": true,
+"size": Vector2(2.2, 1)
+}, {
+"center": Vector2(-9.2, -4),
+"id": &"terrace_pillar_w",
+"kind": &"dark_stone",
+"reflective": false,
+"size": Vector2(1.2, 1.2)
+}, {
+"center": Vector2(9.2, 4),
+"id": &"terrace_pillar_e",
+"kind": &"dark_stone",
+"reflective": false,
+"size": Vector2(1.2, 1.2)
+}])
+elevated_zones = Array[Dictionary]([{
+"center": Vector2(-7.5, -2.2),
+"height": 2.0,
+"id": &"terrace_west",
+"kind": &"stone_terrace",
+"reflective": true,
+"size": Vector2(6.8, 7.2)
+}, {
+"center": Vector2(7.5, 2.2),
+"height": 2.0,
+"id": &"terrace_east",
+"kind": &"stone_terrace",
+"reflective": true,
+"size": Vector2(6.8, 7.2)
+}])
+ramps = Array[Dictionary]([{
+"center": Vector2(-7.5, -7.4),
+"dir": Vector2(0, 1),
+"high_height": 2.0,
+"id": &"ramp_west_n",
+"kind": &"stone_stairs",
+"low_height": 0.0,
+"size": Vector2(3, 3.2)
+}, {
+"center": Vector2(-2.5, 0),
+"dir": Vector2(-1, 0),
+"high_height": 2.0,
+"id": &"ramp_west_e",
+"kind": &"stone_stairs",
+"low_height": 0.0,
+"size": Vector2(3.2, 2.8)
+}, {
+"center": Vector2(7.5, 7.4),
+"dir": Vector2(0, -1),
+"high_height": 2.0,
+"id": &"ramp_east_s",
+"kind": &"stone_stairs",
+"low_height": 0.0,
+"size": Vector2(3, 3.2)
+}, {
+"center": Vector2(2.5, 0),
+"dir": Vector2(1, 0),
+"high_height": 2.0,
+"id": &"ramp_east_w",
+"kind": &"stone_stairs",
+"low_height": 0.0,
+"size": Vector2(3.2, 2.8)
+}])
+item_spawn_points = Array[Dictionary]([{
+"label": "中庭祭坛",
+"pos": Vector2(0, 0)
+}, {
+"label": "西天守台",
+"pos": Vector2(-7.5, -2.2)
+}, {
+"label": "东天守台",
+"pos": Vector2(7.5, 2.2)
+}, {
+"label": "北侧低廊",
+"pos": Vector2(0, -7.8)
+}, {
+"label": "南侧低廊",
+"pos": Vector2(0, 7.8)
+}])
+patrol_points = Array[Vector2]([Vector2(0, 0), Vector2(-7.5, -2.2), Vector2(7.5, 2.2), Vector2(-7.5, -7.4), Vector2(7.5, 7.4), Vector2(-2.5, 0), Vector2(2.5, 0), Vector2(0, -7.2), Vector2(0, 7.2), Vector2(-10, 6.2), Vector2(10, -6.2)])
+sight_occluders = Array[Dictionary]([{
+"angle": 0.0,
+"center": Vector2(-11.8, 4.8),
+"id": &"terrace_maple_nw",
+"kind": &"maple_tree",
+"mode": &"curtain",
+"radius": 1.5,
+"shape": &"circle",
+"size": Vector2(3, 3)
+}, {
+"angle": 0.0,
+"center": Vector2(11.8, -4.8),
+"id": &"terrace_maple_se",
+"kind": &"maple_tree",
+"mode": &"curtain",
+"radius": 1.5,
+"shape": &"circle",
+"size": Vector2(3, 3)
+}, {
+"angle": 0.0,
+"center": Vector2(-6.5, 7.2),
+"id": &"terrace_grass_sw",
+"kind": &"tall_grass",
+"mode": &"brush",
+"radius": 1.4,
+"shape": &"circle",
+"size": Vector2(2.8, 2.8)
+}, {
+"angle": 0.0,
+"center": Vector2(6.5, -7.2),
+"id": &"terrace_grass_ne",
+"kind": &"tall_grass",
+"mode": &"brush",
+"radius": 1.4,
+"shape": &"circle",
+"size": Vector2(2.8, 2.8)
+}])
+ambient_triggers = Array[Dictionary]([{
+"center": Vector2(-4.8, 0),
+"id": &"terrace_chime_w",
+"kind": &"wind_chime",
+"radius": 1.2
+}, {
+"center": Vector2(4.8, 0),
+"id": &"terrace_chime_e",
+"kind": &"wind_chime",
+"radius": 1.2
+}])

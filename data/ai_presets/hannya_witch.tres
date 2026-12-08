@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="AiCharacterPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ai_character_preset.gd" id="1_clu41"]
+
+[resource]
+script = ExtResource("1_clu41")
+preset_id = &"hannya_witch"
+skin_id = &"hannya_witch"
+display_name = "般若·鬼面"
+short_name = "般若"
+archetype_tag = "般若剪影"
+summary_desc = "双弧夹影镖刁钻交汇，明镜与瞬身兼顾反打。"
+weapon_id = &"pincer"
+build_weights = {
+&"dodge": 3,
+&"parry_window": 2,
+&"proj_speed": 3,
+&"tempo": 2
+}

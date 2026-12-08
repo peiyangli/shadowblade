@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="AIProfile" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ai_profile.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+ai_name = "赤牙"
+vision_range = 12.0
+vision_fov_deg = 160.0
+close_sense_range = 3.0
+memory_decay_sec = 3.0
+perception_interval_sec = 0.1
+decision_interval_sec = 0.15
+hear_move_range = 5.0
+hear_sprint_range = 10.0
+hear_attack_range = 7.0
+hear_clash_range = 10.0
+hearing_noise_radius = 1.6
+threat_sense_range = 8.0
+reaction_delay_min_sec = 0.25
+reaction_delay_max_sec = 0.4
+aim_error_deg = 4.0
+melee_engage_range = 1.55
+throw_min_range = 3.5
+throw_max_range = 12.0
+low_stamina_threshold = 35.0
+guard_hold_min_sec = 0.3
+guard_hold_max_sec = 0.6
+stuck_timeout_sec = 1.0
+anti_camp_sec = 8.0

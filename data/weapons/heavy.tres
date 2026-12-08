@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/weapon_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = &"heavy"
+display_name = "风魔重手里剑"
+short_description = "2发四刃碾轻镖/不可反弹打落(只能躲避) | Q聚力【破阵狂轮】：0.55s聚力，反光弹射1次+1s锯旋"
+is_melee = false
+speed = 11.5
+max_ammo = 2
+max_distance = 17.0
+projectile_radius = 0.16
+block_stamina_cost_override = 45.0
+can_be_parry_reflected = false
+unblockable = true
+is_heavy_saw = true
+heavy_max_speed = 16.5
+heavy_saw_linger_sec = 0.55
+hold_effect_id = &"heavy_siege"
+charge_time_sec = 0.55
+charge_max_hold_sec = 0.30
+accent_color = Color(0.95, 0.32, 0.24, 1)

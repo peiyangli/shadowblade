@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="AiCharacterPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ai_character_preset.gd" id="1_uvmuj"]
+
+[resource]
+script = ExtResource("1_uvmuj")
+preset_id = &"shogun_kabuto"
+skin_id = &"shogun_kabuto"
+display_name = "赤备·鹿角"
+short_name = "赤备"
+faction_id = &"budo"
+archetype_tag = "破阵重轮"
+summary_desc = "风魔重手里剑正面碾压轻镖，巨刃与气海双修。"
+weapon_id = &"heavy"
+build_weights = {
+&"parry_window": 1,
+&"proj_size": 4,
+&"stamina": 3,
+&"tempo": 2
+}

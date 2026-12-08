@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="AiCharacterPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ai_character_preset.gd" id="1_sihya"]
+
+[resource]
+script = ExtResource("1_sihya")
+preset_id = &"kunoichi_sakura"
+skin_id = &"kunoichi_sakura"
+display_name = "绯樱·双髻"
+short_name = "绯樱"
+faction_id = &"shadow"
+archetype_tag = "花影回旋"
+summary_desc = "回旋月刃游走拉扯，瞬身与移速灵动难捉。"
+weapon_id = &"boomerang"
+build_weights = {
+&"ammo": 1,
+&"dodge": 3,
+&"move_speed": 4,
+&"tempo": 2
+}

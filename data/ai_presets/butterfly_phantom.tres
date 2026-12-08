@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="AiCharacterPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ai_character_preset.gd" id="1_hdirp"]
+
+[resource]
+script = ExtResource("1_hdirp")
+preset_id = &"butterfly_phantom"
+skin_id = &"butterfly_phantom"
+display_name = "幽蝶·幻影"
+short_name = "幽蝶"
+faction_id = &"shadow"
+archetype_tag = "双弧夹杀"
+summary_desc = "双弧夹影镖两翼合围，高频拔刀蓄势连压。"
+weapon_id = &"pincer"
+build_weights = {
+&"dodge": 1,
+&"move_speed": 2,
+&"proj_speed": 3,
+&"tempo": 4
+}

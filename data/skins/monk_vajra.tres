@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="NinjaSkinDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ninja_skin_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+skin_id = &"monk_vajra"
+unlocked_by_default = true
+display_name = "金刚·苦行"
+title_tag = "罗汉武僧"
+subtitle = "金箍朱印光首 · 巨型念珠背环袈裟"
+faction_id = &"mystic"
+signature_weapon_id = &"heavy"
+unlock_quest_id = &"quest_18_monk_vajra"
+unlock_hint = "试炼NPC · 破防试炼击败「金刚」"
+cloth_dark_color = Color(0.22, 0.12, 0.08, 1.0)
+haori_color = Color(0.76, 0.50, 0.16, 1.0)
+accent_color = Color(0.94, 0.68, 0.22, 1.0)
+armor_color = Color(0.36, 0.22, 0.12, 1.0)
+trim_gold_color = Color(0.94, 0.78, 0.32, 1.0)
+skin_tone_color = Color(0.74, 0.58, 0.46, 1.0)
+hair_color = Color(0.18, 0.14, 0.10, 1.0)
+scarf_color = Color(0.84, 0.34, 0.16, 1.0)
+body_type = &"heavy"
+height_scale = 1.07
+width_scale = 1.16
+headgear_style = &"monk_vajra"
+torso_style = &"monk_kesa"
+lower_style = &"monk_robe"
+shoulder_style = &"bead_shawl"
+back_prop_style = &"giant_beads"
+scarf_style = &"wide_scarf"

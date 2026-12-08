@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="AiCharacterPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ai_character_preset.gd" id="1_knfas"]
+
+[resource]
+script = ExtResource("1_knfas")
+preset_id = &"yaksha_iron"
+skin_id = &"yaksha_iron"
+display_name = "夜叉·铁枷"
+short_name = "夜叉"
+faction_id = &"mystic"
+archetype_tag = "夜叉星爆"
+summary_desc = "裂影十字镖巨刃爆裂，压制力极强的重火力流。"
+weapon_id = &"split"
+build_weights = {
+&"proj_size": 4,
+&"proj_speed": 2,
+&"stamina": 1,
+&"tempo": 3
+}

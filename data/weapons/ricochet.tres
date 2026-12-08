@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/weapon_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = &"ricochet"
+display_name = "折影镖"
+short_description = "18m/s 2次折射(4发) | Q聚力【五折镜影】：至多5次加速折射+预览首段折线"
+is_melee = false
+speed = 18.0
+max_ammo = 4
+max_distance = 32.0
+curve_duration_sec = 0.0
+curve_angular_speed_deg = 0.0
+max_wall_bounces = 2
+hold_effect_id = &"ricochet_five"
+charge_time_sec = 0.45
+charge_max_hold_sec = 0.75
+accent_color = Color(0.92, 0.76, 0.36, 1)

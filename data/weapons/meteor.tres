@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/weapon_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = &"meteor"
+display_name = "落星震刃"
+short_description = "3发高抛越障落点1.95m范围震杀(45体破防) | Q聚力【陨星天坠】：13.5m/2.55m大爆+60体破防+4向碎刃"
+is_melee = false
+speed = 14.5
+max_ammo = 3
+max_distance = 11.0
+projectile_radius = 0.11
+block_stamina_cost_override = 45.0
+is_lob_aoe = true
+lob_min_distance = 2.0
+lob_max_distance = 11.0
+lob_charged_max_distance = 13.5
+lob_arc_height = 4.2
+blast_radius = 1.95
+charged_blast_radius = 2.55
+charged_block_stamina_cost = 60.0
+charged_shrapnel_count = 4
+charged_shrapnel_speed = 18.0
+charged_shrapnel_distance = 3.8
+hold_effect_id = &"meteor_impact"
+charge_time_sec = 0.5
+charge_max_hold_sec = 0.45
+accent_color = Color(1, 0.5, 0.22, 1)

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AiCharacterPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ai_character_preset.gd" id="1_lb77y"]
+
+[resource]
+script = ExtResource("1_lb77y")
+preset_id = &"blind_swordsaint"
+skin_id = &"blind_swordsaint"
+display_name = "盲剑·白绫"
+short_name = "盲剑"
+faction_id = &"budo"
+archetype_tag = "心眼折影"
+summary_desc = "折影镖配满级明镜止水，专精读招连弹反制。"
+build_weights = {
+&"parry_window": 5,
+&"proj_speed": 2,
+&"stamina": 3
+}

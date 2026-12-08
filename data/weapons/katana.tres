@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/weapon_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = &"katana"
+display_name = "忍刀"
+short_description = "近身致命一闪，扇形斩击"
+is_melee = true
+speed = 0.0
+max_ammo = 0
+max_distance = 1.8
+curve_duration_sec = 0.0
+curve_angular_speed_deg = 0.0
+max_wall_bounces = 0
+accent_color = Color(0.92, 0.9, 0.84, 1)

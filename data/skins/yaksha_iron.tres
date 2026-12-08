@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="NinjaSkinDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ninja_skin_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+skin_id = &"yaksha_iron"
+unlocked_by_default = true
+display_name = "夜叉·铁枷"
+title_tag = "断刃囚鬼"
+subtitle = "铆钉铁笼断角面 · 锈铁鳞甲背悬残环"
+faction_id = &"mystic"
+signature_weapon_id = &"split"
+unlock_quest_id = &"quest_20_yaksha_iron"
+unlock_hint = "最终试炼NPC · 击败「夜叉」"
+cloth_dark_color = Color(0.10, 0.12, 0.11, 1.0)
+haori_color = Color(0.20, 0.24, 0.22, 1.0)
+accent_color = Color(0.32, 0.84, 0.68, 1.0)
+armor_color = Color(0.26, 0.24, 0.22, 1.0)
+trim_gold_color = Color(0.74, 0.56, 0.34, 1.0)
+hair_color = Color(0.14, 0.16, 0.15, 1.0)
+scarf_color = Color(0.22, 0.64, 0.52, 1.0)
+body_type = &"heavy"
+height_scale = 1.06
+width_scale = 1.13
+headgear_style = &"yaksha_iron"
+torso_style = &"scale_haori"
+lower_style = &"tassets_kusazuri"
+shoulder_style = &"jagged_oni"
+back_prop_style = &"iron_halo"
+scarf_style = &"smoke_wisps"

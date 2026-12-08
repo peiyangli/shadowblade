@@ -1,0 +1,78 @@
+[gd_resource type="Resource" script_class="MapDefinition" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/map_definition.gd" id="1_y2qe3"]
+
+[resource]
+script = ExtResource("1_y2qe3")
+map_id = &"gale_canyon"
+display_name = "朔风裂谷"
+subtitle = "风蚀红岩 · 朔风偏镖"
+tactical_tag = "28×18横向峡谷 · 周期横风拐弯弹道 · 顺风+15%移速"
+theme_id = &"gale_canyon"
+sort_order = 50
+preview_image_path = "res://assets/textures/map_previews/gale_canyon.png"
+half_extent = 14.0
+half_size = Vector2(14, 8.8)
+circle_radius = 14.0
+wall_thickness = 0.6
+obstacle_height = 2.4
+camera_size = 20.0
+outer_walls_reflective = false
+spawn_a = Vector2(-11.6, 0)
+spawn_b = Vector2(11.6, 0)
+altar_radius = 2.9
+obstacles = Array[Dictionary]([{
+"center": Vector2(-7.4, -0.5),
+"id": &"canyon_rock_w",
+"kind": &"canyon_rock",
+"reflective": false,
+"size": Vector2(1.2, 3.6)
+}, {
+"center": Vector2(7.4, 0.5),
+"id": &"canyon_rock_e",
+"kind": &"canyon_rock",
+"reflective": false,
+"size": Vector2(1.2, 3.6)
+}, {
+"center": Vector2(-3.8, -5),
+"id": &"bronze_slab_nw",
+"kind": &"bronze_slab",
+"reflective": true,
+"size": Vector2(3, 1.05)
+}, {
+"center": Vector2(3.8, 5),
+"id": &"bronze_slab_se",
+"kind": &"bronze_slab",
+"reflective": true,
+"size": Vector2(3, 1.05)
+}, {
+"center": Vector2(-3.4, 4.5),
+"id": &"canyon_boulder_sw",
+"kind": &"canyon_rock",
+"reflective": false,
+"size": Vector2(1.8, 1.6)
+}, {
+"center": Vector2(3.4, -4.5),
+"id": &"canyon_boulder_ne",
+"kind": &"canyon_rock",
+"reflective": false,
+"size": Vector2(1.8, 1.6)
+}])
+wind_enabled = true
+item_spawn_points = Array[Dictionary]([{
+"label": "风眼古坛",
+"pos": Vector2(0, 0)
+}, {
+"label": "北崖风口",
+"pos": Vector2(0, -5.8)
+}, {
+"label": "南崖风口",
+"pos": Vector2(0, 5.8)
+}, {
+"label": "西峡风廊",
+"pos": Vector2(-3.4, 0)
+}, {
+"label": "东峡风廊",
+"pos": Vector2(3.4, 0)
+}])
+patrol_points = Array[Vector2]([Vector2(0, 0), Vector2(0, -6.2), Vector2(0, 6.2), Vector2(-10.5, -5.5), Vector2(10.5, 5.5), Vector2(-10.5, 5.5), Vector2(10.5, -5.5), Vector2(-4.2, -1.5), Vector2(4.2, 1.5)])

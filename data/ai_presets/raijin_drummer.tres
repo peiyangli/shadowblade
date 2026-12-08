@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="AiCharacterPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ai_character_preset.gd" id="1_0i4cp"]
+
+[resource]
+script = ExtResource("1_0i4cp")
+preset_id = &"raijin_drummer"
+skin_id = &"raijin_drummer"
+display_name = "雷鸣·太鼓"
+short_name = "雷鸣"
+archetype_tag = "雷鼓齐射"
+summary_desc = "三连散镖高频火力覆盖，暗器囊与拔刀蓄势拉满。"
+weapon_id = &"spread"
+build_weights = {
+&"ammo": 3,
+&"proj_size": 2,
+&"stamina": 1,
+&"tempo": 4
+}

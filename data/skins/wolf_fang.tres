@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="NinjaSkinDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ninja_skin_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+skin_id = &"wolf_fang"
+unlocked_by_default = true
+display_name = "苍狼·孤牙"
+title_tag = "北境猎忍"
+subtitle = "霜狼皮兜铁颚 · 绷带猎甲双卷轴背囊"
+faction_id = &"budo"
+signature_weapon_id = &"spread"
+unlock_quest_id = &"quest_09_wolf_fang"
+unlock_hint = "试炼NPC · 镜冰寒潭击败「苍狼」"
+cloth_dark_color = Color(0.13, 0.15, 0.18, 1.0)
+haori_color = Color(0.32, 0.37, 0.43, 1.0)
+accent_color = Color(0.56, 0.78, 0.92, 1.0)
+armor_color = Color(0.23, 0.26, 0.31, 1.0)
+trim_gold_color = Color(0.76, 0.78, 0.82, 1.0)
+hair_color = Color(0.42, 0.46, 0.52, 1.0)
+scarf_color = Color(0.46, 0.56, 0.66, 1.0)
+body_type = &"heavy"
+height_scale = 1.04
+width_scale = 1.10
+headgear_style = &"wolf_fang"
+torso_style = &"bandaged_ronin"
+lower_style = &"tattered_hem"
+shoulder_style = &"feather_collar"
+back_prop_style = &"scroll_pack"
+scarf_style = &"tattered_cape"

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="AiCharacterPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ai_character_preset.gd" id="1_6iubx"]
+
+[resource]
+script = ExtResource("1_6iubx")
+preset_id = &"onmyoji_eboshi"
+skin_id = &"onmyoji_eboshi"
+display_name = "晴明·乌帽"
+short_name = "晴明"
+faction_id = &"mystic"
+archetype_tag = "星阵悬月"
+summary_desc = "悬月延时镖三星布阵，拔刀蓄势加快结阵节奏。"
+weapon_id = &"delay"
+build_weights = {
+&"ammo": 3,
+&"proj_speed": 3,
+&"tempo": 4
+}

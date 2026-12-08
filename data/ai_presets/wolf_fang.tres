@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="AiCharacterPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ai_character_preset.gd" id="1_ytcn2"]
+
+[resource]
+script = ExtResource("1_ytcn2")
+preset_id = &"wolf_fang"
+skin_id = &"wolf_fang"
+display_name = "苍狼·孤牙"
+short_name = "苍狼"
+faction_id = &"budo"
+archetype_tag = "狂牙散射"
+summary_desc = "三连散镖近中距扇面压制，疾步贴身狩猎。"
+weapon_id = &"spread"
+build_weights = {
+&"ammo": 3,
+&"dodge": 2,
+&"move_speed": 3,
+&"proj_speed": 2
+}

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/weapon_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = &"delay"
+display_name = "悬月延时镖"
+short_description = "3发悬停追踪鼠标再按E突刺 | Q聚力【三星悬阵】：一次部署至多3枚三角阵，再按E三向齐射汇聚！"
+is_melee = false
+speed = 28.0
+max_ammo = 3
+max_distance = 19.0
+is_delayed = true
+delay_deploy_speed = 24.0
+delay_deploy_max_dist = 8.5
+delay_hover_sec = 4.0
+delay_dash_speed = 28.0
+hold_effect_id = &"delay_triarray"
+charge_time_sec = 0.45
+charge_max_hold_sec = 0.55
+accent_color = Color(1, 0.86, 0.34, 1)

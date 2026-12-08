@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="NinjaSkinDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ninja_skin_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+skin_id = &"butterfly_phantom"
+unlocked_by_default = true
+display_name = "幽蝶·幻影"
+title_tag = "幻梦蝶忍"
+subtitle = "银蝶半面羽翼肩 · 靛紫灵火双缎"
+faction_id = &"shadow"
+signature_weapon_id = &"pincer"
+unlock_quest_id = &"quest_05_butterfly_phantom"
+unlock_hint = "试炼NPC · 击败幻忍「幽蝶」"
+cloth_dark_color = Color(0.10, 0.09, 0.19, 1.0)
+haori_color = Color(0.24, 0.20, 0.48, 1.0)
+accent_color = Color(0.62, 0.56, 0.98, 1.0)
+armor_color = Color(0.18, 0.16, 0.34, 1.0)
+trim_gold_color = Color(0.84, 0.86, 0.94, 1.0)
+skin_tone_color = Color(0.87, 0.80, 0.78, 1.0)
+hair_color = Color(0.12, 0.10, 0.24, 1.0)
+scarf_color = Color(0.56, 0.50, 0.94, 1.0)
+body_type = &"mystic"
+height_scale = 0.96
+width_scale = 0.88
+headgear_style = &"butterfly_phantom"
+torso_style = &"onmyoji_kariginu"
+lower_style = &"furisode_skirt"
+shoulder_style = &"wing_mantle"
+back_prop_style = &"spirit_orbs"
+scarf_style = &"twin_ribbon"

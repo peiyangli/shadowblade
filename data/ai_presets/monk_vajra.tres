@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="AiCharacterPreset" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ai_character_preset.gd" id="1_mkkga"]
+
+[resource]
+script = ExtResource("1_mkkga")
+preset_id = &"monk_vajra"
+skin_id = &"monk_vajra"
+display_name = "金刚·苦行"
+short_name = "金刚"
+faction_id = &"mystic"
+archetype_tag = "金刚巨轮"
+summary_desc = "风魔重手里剑稳步推进，气海与明镜防线坚不可摧。"
+weapon_id = &"heavy"
+build_weights = {
+&"parry_window": 3,
+&"proj_size": 3,
+&"stamina": 4
+}

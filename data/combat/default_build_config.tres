@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="BuildConfig" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/build_config.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+default_budget = 10
+allowed_budgets = Array[int]([0, 10, 18])
+max_move_speed = 5
+max_stamina = 5
+max_dodge = 4
+max_proj_speed = 5
+max_ammo = 3
+max_proj_size = 4
+max_parry_window = 5
+max_tempo = 5
+move_speed_step = 0.05
+stamina_max_step = 10.0
+stamina_regen_step = 0.12
+dodge_distance_step = 0.08
+dodge_recovery_reduce_ticks_step = 1
+proj_speed_step = 0.05
+proj_radius_step = 0.15
+smoke_radius_step = 0.08
+parry_bonus_ticks_step = 2
+throw_cd_reduce_step = 0.06
+charge_time_reduce_step = 0.07
+hard_max_proj_speed = 42.0
+hard_max_proj_radius = 0.28
+hard_max_total_parry_ticks = 36
+hard_min_dodge_recovery_ticks = 2

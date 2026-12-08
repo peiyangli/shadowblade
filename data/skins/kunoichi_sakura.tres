@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="NinjaSkinDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ninja_skin_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+skin_id = &"kunoichi_sakura"
+unlocked_by_default = true
+display_name = "绯樱·双髻"
+title_tag = "花影女忍"
+subtitle = "金簪双髻油纸伞 · 绯樱振袖燕尾裳"
+faction_id = &"shadow"
+signature_weapon_id = &"boomerang"
+unlock_quest_id = &"quest_02_kunoichi_sakura"
+unlock_hint = "试炼NPC · 击败「绯樱」后解锁"
+cloth_dark_color = Color(0.16, 0.09, 0.14, 1.0)
+haori_color = Color(0.68, 0.24, 0.38, 1.0)
+accent_color = Color(0.95, 0.56, 0.70, 1.0)
+armor_color = Color(0.24, 0.14, 0.22, 1.0)
+trim_gold_color = Color(0.94, 0.78, 0.44, 1.0)
+skin_tone_color = Color(0.88, 0.78, 0.72, 1.0)
+hair_color = Color(0.11, 0.06, 0.10, 1.0)
+scarf_color = Color(0.90, 0.46, 0.62, 1.0)
+body_type = &"slender"
+height_scale = 0.94
+width_scale = 0.88
+headgear_style = &"kunoichi_sakura"
+torso_style = &"kimono_wrap"
+lower_style = &"furisode_skirt"
+shoulder_style = &"wide_sleeves"
+back_prop_style = &"oil_parasol"
+scarf_style = &"swallowtail"

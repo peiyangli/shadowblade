@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="NinjaSkinDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ninja_skin_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+skin_id = &"bamboo_bandit"
+unlocked_by_default = true
+display_name = "青竹·疾风"
+title_tag = "竹林游侠"
+subtitle = "素白钵卷冲天辫 · 翠鳞轻甲朱红葫芦"
+faction_id = &"budo"
+signature_weapon_id = &"wire"
+unlock_quest_id = &"quest_10_bamboo_bandit"
+unlock_hint = "试炼NPC · 无边断桥击败「青竹」"
+cloth_dark_color = Color(0.09, 0.14, 0.11, 1.0)
+haori_color = Color(0.18, 0.38, 0.25, 1.0)
+accent_color = Color(0.46, 0.86, 0.52, 1.0)
+armor_color = Color(0.20, 0.28, 0.22, 1.0)
+trim_gold_color = Color(0.86, 0.66, 0.34, 1.0)
+hair_color = Color(0.08, 0.10, 0.08, 1.0)
+scarf_color = Color(0.38, 0.78, 0.44, 1.0)
+body_type = &"agile_hunch"
+height_scale = 0.98
+width_scale = 0.98
+headgear_style = &"bamboo_bandit"
+torso_style = &"scale_haori"
+lower_style = &"shinobi_hakama"
+shoulder_style = &"asym_pauldron"
+back_prop_style = &"wine_gourd"
+scarf_style = &"twin_ribbon"

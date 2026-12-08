@@ -1,0 +1,53 @@
+[gd_resource type="Resource" script_class="MapDefinition" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/map_definition.gd" id="1_vuyo7"]
+
+[resource]
+script = ExtResource("1_vuyo7")
+map_id = &"dojo_courtyard"
+display_name = "影流竹庭"
+subtitle = "青石竹林 · 演武道场"
+tactical_tag = "20×20演武方庭 · 开阔视线 · 反光试镖柱与木人演武"
+theme_id = &"dojo"
+map_category = &"training"
+sort_order = 999
+is_playable_in_lobby = false
+half_extent = 10.0
+half_size = Vector2(10, 10)
+circle_radius = 10.0
+wall_thickness = 0.45
+obstacle_height = 1.9
+camera_size = 20.4
+spawn_a = Vector2(0, -4.4)
+spawn_b = Vector2(0, 6.6)
+altar_radius = 2.6
+obstacles = Array[Dictionary]([{
+"center": Vector2(-5.8, -1.4),
+"id": &"dojo_mirror_w",
+"kind": &"pillar",
+"reflective": true,
+"size": Vector2(1.4, 1.4)
+}, {
+"center": Vector2(5.8, -1.4),
+"id": &"dojo_mirror_e",
+"kind": &"pillar",
+"reflective": true,
+"size": Vector2(1.4, 1.4)
+}, {
+"center": Vector2(0, -7),
+"id": &"dojo_screen_n",
+"kind": &"screen",
+"reflective": false,
+"size": Vector2(3.6, 0.7)
+}])
+item_spawn_points = Array[Dictionary]([{
+"label": "演武中环",
+"pos": Vector2(0, 0)
+}, {
+"label": "西竹石阶",
+"pos": Vector2(-4.2, 2.2)
+}, {
+"label": "东竹石阶",
+"pos": Vector2(4.2, 2.2)
+}])
+patrol_points = Array[Vector2]([Vector2(0, 0), Vector2(-5.5, 3), Vector2(5.5, 3), Vector2(-5.5, -5), Vector2(5.5, -5), Vector2(0, 5)])

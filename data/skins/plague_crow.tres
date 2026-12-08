@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="NinjaSkinDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ninja_skin_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+skin_id = &"plague_crow"
+unlocked_by_default = true
+display_name = "鸦医·白喙"
+title_tag = "毒雾暗医"
+subtitle = "骨白长喙鸟面 · 翠毒药篓鸦羽披"
+faction_id = &"shadow"
+signature_weapon_id = &"split"
+unlock_quest_id = &"quest_04_plague_crow"
+unlock_hint = "试炼NPC · 击败毒雾暗医「鸦医」"
+cloth_dark_color = Color(0.08, 0.10, 0.09, 1.0)
+haori_color = Color(0.14, 0.22, 0.18, 1.0)
+accent_color = Color(0.30, 0.82, 0.56, 1.0)
+armor_color = Color(0.17, 0.19, 0.18, 1.0)
+trim_gold_color = Color(0.76, 0.68, 0.42, 1.0)
+hair_color = Color(0.06, 0.07, 0.07, 1.0)
+scarf_color = Color(0.24, 0.68, 0.46, 1.0)
+body_type = &"agile_hunch"
+height_scale = 0.99
+width_scale = 0.95
+headgear_style = &"plague_crow"
+torso_style = &"bandaged_ronin"
+lower_style = &"tattered_hem"
+shoulder_style = &"feather_collar"
+back_prop_style = &"bamboo_basket"
+scarf_style = &"smoke_wisps"

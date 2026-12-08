@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="NinjaSkinDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ninja_skin_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+skin_id = &"bamboo_veil"
+unlocked_by_default = true
+display_name = "烟雨·垂纱"
+title_tag = "幽帘刺客"
+subtitle = "市女垂纱竹笠 · 孤灯烟青雨裳"
+faction_id = &"shadow"
+signature_weapon_id = &"smoke"
+unlock_quest_id = &"quest_03_bamboo_veil"
+unlock_hint = "试炼NPC · 雾中破阵击败「烟雨」"
+cloth_dark_color = Color(0.11, 0.15, 0.19, 1.0)
+haori_color = Color(0.24, 0.42, 0.46, 1.0)
+accent_color = Color(0.66, 0.88, 0.90, 1.0)
+armor_color = Color(0.18, 0.25, 0.30, 1.0)
+trim_gold_color = Color(0.82, 0.76, 0.58, 1.0)
+skin_tone_color = Color(0.86, 0.78, 0.74, 1.0)
+hair_color = Color(0.08, 0.10, 0.13, 1.0)
+scarf_color = Color(0.76, 0.90, 0.92, 1.0)
+body_type = &"slender"
+height_scale = 0.98
+width_scale = 0.90
+headgear_style = &"bamboo_veil"
+torso_style = &"kimono_wrap"
+lower_style = &"furisode_skirt"
+shoulder_style = &"ronin_mantle"
+back_prop_style = &"lantern_staff"
+scarf_style = &"talisman_ribbons"

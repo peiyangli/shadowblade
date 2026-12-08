@@ -1,0 +1,62 @@
+[gd_resource type="Resource" script_class="MapDefinition" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/map_definition.gd" id="1_tqvl2"]
+
+[resource]
+script = ExtResource("1_tqvl2")
+tactical_tag = "24×24方院 · 外墙反光 · 经典全能"
+preview_image_path = "res://assets/textures/map_previews/crescent_shrine.png"
+obstacles = Array[Dictionary]([{
+"center": Vector2(0, -5),
+"id": &"screen_a",
+"kind": &"screen",
+"reflective": false,
+"size": Vector2(4, 0.8)
+}, {
+"center": Vector2(0, 5),
+"id": &"screen_b",
+"kind": &"screen",
+"reflective": false,
+"size": Vector2(4, 0.8)
+}, {
+"center": Vector2(-5, -3),
+"id": &"pillar_nw",
+"kind": &"pillar",
+"reflective": true,
+"size": Vector2(1.6, 1.6)
+}, {
+"center": Vector2(5, 3),
+"id": &"pillar_se",
+"kind": &"pillar",
+"reflective": true,
+"size": Vector2(1.6, 1.6)
+}, {
+"center": Vector2(5, -3),
+"id": &"pillar_ne",
+"kind": &"pillar",
+"reflective": true,
+"size": Vector2(1.6, 1.6)
+}, {
+"center": Vector2(-5, 3),
+"id": &"pillar_sw",
+"kind": &"pillar",
+"reflective": true,
+"size": Vector2(1.6, 1.6)
+}])
+item_spawn_points = Array[Dictionary]([{
+"label": "中央祭坛",
+"pos": Vector2(0, 0)
+}, {
+"label": "西侧通道",
+"pos": Vector2(-5, 0)
+}, {
+"label": "东侧通道",
+"pos": Vector2(5, 0)
+}, {
+"label": "西侧外廊",
+"pos": Vector2(-9.2, 0)
+}, {
+"label": "东侧外廊",
+"pos": Vector2(9.2, 0)
+}])
+patrol_points = Array[Vector2]([Vector2(0, 0), Vector2(-8.5, 0), Vector2(8.5, 0), Vector2(-8, -7), Vector2(8, -7), Vector2(-8, 7), Vector2(8, 7), Vector2(0, -2.5), Vector2(0, 2.5)])

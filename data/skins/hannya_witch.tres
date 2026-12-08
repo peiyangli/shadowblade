@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="NinjaSkinDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ninja_skin_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+skin_id = &"hannya_witch"
+unlocked_by_default = true
+display_name = "般若·鬼面"
+title_tag = "怨铃鬼姬"
+subtitle = "象牙双角般若面 · 深绯振袖幽火提灯"
+faction_id = &"yokai"
+signature_weapon_id = &"pincer"
+unlock_quest_id = &"quest_15_hannya_witch"
+unlock_hint = "试炼NPC · 鬼邸障子屋击败「般若」"
+cloth_dark_color = Color(0.12, 0.06, 0.08, 1.0)
+haori_color = Color(0.48, 0.11, 0.18, 1.0)
+accent_color = Color(0.92, 0.34, 0.38, 1.0)
+armor_color = Color(0.22, 0.10, 0.14, 1.0)
+trim_gold_color = Color(0.92, 0.78, 0.40, 1.0)
+hair_color = Color(0.06, 0.05, 0.07, 1.0)
+scarf_color = Color(0.09, 0.07, 0.10, 1.0)
+body_type = &"tall_robed"
+height_scale = 1.02
+width_scale = 0.93
+headgear_style = &"hannya_witch"
+torso_style = &"kimono_wrap"
+lower_style = &"furisode_skirt"
+shoulder_style = &"wide_sleeves"
+back_prop_style = &"lantern_staff"
+scarf_style = &"long_hair"

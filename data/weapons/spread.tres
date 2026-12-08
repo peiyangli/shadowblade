@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/weapon_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = &"spread"
+display_name = "三连散镖"
+short_description = "9枚(3组)24°扇形 | Q聚力【聚束三连射】：扇形收拢4°，21m/s 直线三连点射破防"
+is_melee = false
+speed = 16.0
+max_ammo = 9
+max_distance = 12.0
+volley_count = 3
+spread_angle_deg = 24.0
+hold_effect_id = &"spread_focus"
+charge_time_sec = 0.45
+charge_max_hold_sec = 0.40
+accent_color = Color(0.96, 0.62, 0.38, 1)

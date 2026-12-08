@@ -1,0 +1,64 @@
+[gd_resource type="Resource" script_class="CombatTuning" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/combat_tuning.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+actor_radius = 0.35
+hurtbox_min_y = 0.2
+hurtbox_max_y = 1.7
+move_speed = 5.8
+sprint_speed = 7.0
+move_accel_time = 0.05
+aim_deadzone_distance = 0.15
+max_stamina = 100.0
+sprint_stamina_per_sec = 15.0
+stamina_regen_per_sec = 20.0
+stamina_regen_delay_sec = 0.6
+dodge_stamina_cost = 35.0
+block_stamina_cost = 20.0
+parry_stamina_cost = 5.0
+heavy_parry_stamina_cost = 12.0
+speed_mult_free = 1.0
+speed_mult_windup = 0.45
+speed_mult_active = 0.25
+speed_mult_recovery = 0.6
+speed_mult_guard = 0.6
+speed_mult_dodge_recovery = 0.6
+input_buffer_sec = 0.134
+recovery_dodge_cancel_sec = 0.1
+melee_windup_sec = 0.133
+melee_active_sec = 0.083
+melee_recovery_sec = 0.233
+melee_range = 1.9
+melee_arc_deg = 100.0
+melee_stamina_cost = 0.0
+melee_parry_stagger_sec = 0.25
+melee_combo_chain_grace_sec = 0.32
+melee_dodge_chain_grace_sec = 0.35
+throw_windup_sec = 0.15
+tap_throw_windup_sec = 0.11
+throw_active_sec = 0.05
+throw_recovery_sec = 0.2
+throw_cooldown_sec = 0.65
+projectile_radius = 0.08
+projectile_height = 1.0
+projectile_spawn_offset = 0.42
+max_parry_reflections = 4
+dodge_distance = 2.5
+dodge_duration_sec = 0.2
+dodge_recovery_sec = 0.12
+guard_arc_deg = 90.0
+guard_turn_rate_deg = 540.0
+perfect_guard_ticks = 18
+throw_block_window_ticks = 11
+guard_reentry_cooldown_sec = 0.25
+pickup_radius = 0.9
+pickup_lifetime_sec = 0.0
+ready_duration_sec = 2.0
+round2_ready_duration_sec = 1.4
+round_duration_sec = 60.0
+altar_start_sec = 45.0
+round_result_duration_sec = 2.0
+rounds_to_win = 3
+max_rounds = 7

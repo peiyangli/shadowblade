@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/weapon_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = &"curve"
+display_name = "弧月镖"
+short_description = "15m/s 绕掩体(4发,每发交替左右绕) | Q聚力【满月钩杀】：±185°/s 极限深弯绕大石屏"
+is_melee = false
+speed = 15.0
+max_ammo = 4
+max_distance = 22.0
+curve_duration_sec = 0.75
+curve_angular_speed_deg = 115.0
+max_wall_bounces = 0
+hold_effect_id = &"curve_deep"
+charge_time_sec = 0.45
+charge_max_hold_sec = 0.65
+accent_color = Color(0.42, 0.86, 0.94, 1)

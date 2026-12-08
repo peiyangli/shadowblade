@@ -1,0 +1,85 @@
+[gd_resource type="Resource" script_class="MapDefinition" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/map_definition.gd" id="1_luf6c"]
+
+[resource]
+script = ExtResource("1_luf6c")
+map_id = &"frozen_lake"
+display_name = "镜冰寒潭"
+subtitle = "天然冰湖 · 惯性滑行"
+tactical_tag = "真圆形冰湖 · 冰面飘移/闪避+20% · 礁石急停"
+theme_id = &"frozen_lake"
+sort_order = 40
+preview_image_path = "res://assets/textures/map_previews/frozen_lake.png"
+arena_shape = &"circle"
+wall_thickness = 0.6
+obstacle_height = 2.1
+outer_walls_reflective = false
+obstacles = Array[Dictionary]([{
+"center": Vector2(0, -5.2),
+"id": &"ice_ridge_n",
+"kind": &"snow_rock",
+"reflective": false,
+"size": Vector2(3.6, 0.9)
+}, {
+"center": Vector2(0, 5.2),
+"id": &"ice_ridge_s",
+"kind": &"snow_rock",
+"reflective": false,
+"size": Vector2(3.6, 0.9)
+}, {
+"center": Vector2(-5.4, -1.6),
+"id": &"crystal_w",
+"kind": &"ice_pillar",
+"reflective": true,
+"size": Vector2(1.4, 2.2)
+}, {
+"center": Vector2(5.4, 1.6),
+"id": &"crystal_e",
+"kind": &"ice_pillar",
+"reflective": true,
+"size": Vector2(1.4, 2.2)
+}, {
+"center": Vector2(5.6, -4.4),
+"id": &"boulder_ne",
+"kind": &"snow_rock",
+"reflective": false,
+"size": Vector2(1.7, 1.5)
+}, {
+"center": Vector2(-5.6, 4.4),
+"id": &"boulder_sw",
+"kind": &"snow_rock",
+"reflective": false,
+"size": Vector2(1.7, 1.5)
+}])
+ice_surface = true
+grip_zones = Array[Dictionary]([{
+"center": Vector2(0, -9),
+"radius": 2.4
+}, {
+"center": Vector2(0, 9),
+"radius": 2.4
+}, {
+"center": Vector2(-6.6, 4.4),
+"radius": 2.6
+}, {
+"center": Vector2(6.6, -4.4),
+"radius": 2.6
+}])
+item_spawn_points = Array[Dictionary]([{
+"label": "冰心月纹",
+"pos": Vector2(0, 0)
+}, {
+"label": "西冰裂带",
+"pos": Vector2(-4.2, 2.2)
+}, {
+"label": "东冰裂带",
+"pos": Vector2(4.2, -2.2)
+}, {
+"label": "西岸寒冰",
+"pos": Vector2(-8.4, -1)
+}, {
+"label": "东岸寒冰",
+"pos": Vector2(8.4, 1)
+}])
+patrol_points = Array[Vector2]([Vector2(0, 0), Vector2(-7.8, 0), Vector2(7.8, 0), Vector2(-4.5, -6.8), Vector2(4.5, 6.8), Vector2(4.5, -6.8), Vector2(-4.5, 6.8), Vector2(-3, 2.5), Vector2(3, -2.5)])

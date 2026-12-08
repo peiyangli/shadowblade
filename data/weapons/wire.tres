@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/weapon_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = &"wire"
+display_name = "钢丝镖"
+short_description = "1发连丝(永不丢镖/无法易主)：E普镖到点或再按E均高速23m/s收回穿刺 | Q聚力【影索飞钩】：17m远射，到点或途中按E/Q直接22m/s飞跃(耗20体)"
+is_melee = false
+speed = 20.0
+max_ammo = 1
+max_distance = 12.5
+can_be_parry_reflected = false
+is_wire = true
+wire_reel_speed = 23.0
+hold_effect_id = &"wire_grapple"
+charge_time_sec = 0.45
+charge_max_hold_sec = 0.60
+accent_color = Color(0.84, 0.90, 0.98, 1)

@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="NinjaSkinDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ninja_skin_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+skin_id = &"onmyoji_eboshi"
+unlocked_by_default = true
+display_name = "晴明·乌帽"
+title_tag = "星辰阴阳师"
+subtitle = "高耸漆黑立乌帽 · 狩衣星袍悬符阵"
+faction_id = &"mystic"
+signature_weapon_id = &"delay"
+unlock_quest_id = &"quest_17_onmyoji_eboshi"
+unlock_hint = "试炼NPC · 残月降符试炼击败「晴明」"
+cloth_dark_color = Color(0.12, 0.10, 0.20, 1.0)
+haori_color = Color(0.84, 0.85, 0.90, 1.0)
+accent_color = Color(0.46, 0.42, 0.88, 1.0)
+armor_color = Color(0.22, 0.18, 0.42, 1.0)
+trim_gold_color = Color(0.92, 0.78, 0.38, 1.0)
+skin_tone_color = Color(0.88, 0.80, 0.74, 1.0)
+hair_color = Color(0.08, 0.08, 0.12, 1.0)
+scarf_color = Color(0.88, 0.84, 0.64, 1.0)
+body_type = &"tall_robed"
+height_scale = 1.05
+width_scale = 0.95
+headgear_style = &"onmyoji_eboshi"
+torso_style = &"onmyoji_kariginu"
+lower_style = &"wide_hakama"
+shoulder_style = &"wide_sleeves"
+back_prop_style = &"talisman_halo"
+scarf_style = &"talisman_ribbons"

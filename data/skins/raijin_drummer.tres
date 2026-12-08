@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="NinjaSkinDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/ninja_skin_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+skin_id = &"raijin_drummer"
+unlocked_by_default = true
+display_name = "雷鸣·太鼓"
+title_tag = "鸣神雷鬼"
+subtitle = "银发金雷角 · 六连巴纹雷鼓背轮"
+faction_id = &"yokai"
+signature_weapon_id = &"spread"
+unlock_quest_id = &"quest_14_raijin_drummer"
+unlock_hint = "试炼NPC · 击败鸣神「雷鸣」"
+cloth_dark_color = Color(0.10, 0.13, 0.22, 1.0)
+haori_color = Color(0.17, 0.27, 0.52, 1.0)
+accent_color = Color(0.96, 0.80, 0.28, 1.0)
+armor_color = Color(0.18, 0.24, 0.40, 1.0)
+trim_gold_color = Color(0.96, 0.82, 0.34, 1.0)
+skin_tone_color = Color(0.76, 0.66, 0.60, 1.0)
+hair_color = Color(0.86, 0.90, 0.98, 1.0)
+scarf_color = Color(0.34, 0.68, 0.96, 1.0)
+body_type = &"heavy"
+height_scale = 1.05
+width_scale = 1.12
+headgear_style = &"raijin_drummer"
+torso_style = &"bandaged_ronin"
+lower_style = &"wide_hakama"
+shoulder_style = &"jagged_oni"
+back_prop_style = &"raijin_drums"
+scarf_style = &"twin_ribbon"

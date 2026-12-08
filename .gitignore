@@ -1,0 +1,39 @@
+# Godot 4+ generated caches & editor state
+.godot/
+.import/
+*.translation
+override.cfg
+
+# Build & export outputs
+builds/
+export_presets.cfg
+*.pck
+*.exe
+*.console.exe
+*.dmg
+*.app/
+*.apk
+*.aab
+*.ipa
+*.wasm
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# Python / scripting caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE & OS artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db

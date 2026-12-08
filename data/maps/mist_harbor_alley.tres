@@ -1,0 +1,404 @@
+[gd_resource type="Resource" script_class="MapDefinition" format=3]
+
+[ext_resource type="Script" path="res://scripts/core/map_definition.gd" id="1_2e341"]
+
+[resource]
+script = ExtResource("1_2e341")
+map_id = &"mist_harbor_alley"
+display_name = "雾港夜街"
+subtitle = "雨夜町巷 · 柳帘水桥"
+tactical_tag = "44×38雨夜港街 · 16人/6阵 · 暖帘/垂柳/浅水洼/风铃"
+theme_id = &"mist_harbor"
+map_category = &"large"
+sort_order = 80
+preview_image_path = "res://assets/textures/map_previews/mist_harbor_alley.png"
+half_extent = 22.0
+half_size = Vector2(22, 19)
+circle_radius = 22.0
+wall_thickness = 0.6
+obstacle_height = 2.5
+camera_size = 38.5
+combat_camera_size = 16.8
+max_actors = 16
+max_factions = 6
+recommended_formations = Array[Dictionary]([{
+"desc": "双人雨巷听铃暗杀",
+"faction_count": 2,
+"id": &"team_2v2",
+"is_ffa": false,
+"label": "2v2 夜袭",
+"team_sizes": [2, 2],
+"total_actors": 4
+}, {
+"desc": "8人水桥暖帘攻防",
+"faction_count": 2,
+"id": &"mh_4v4",
+"is_ffa": false,
+"label": "4v4 巷战",
+"team_sizes": [4, 4],
+"total_actors": 8
+}, {
+"desc": "16人东西码头大决战",
+"faction_count": 2,
+"id": &"mh_8v8",
+"is_ffa": false,
+"label": "8v8 满编",
+"team_sizes": [8, 8],
+"total_actors": 16
+}, {
+"desc": "12人六方夜街乱斗",
+"faction_count": 6,
+"id": &"mh_6x2",
+"is_ffa": false,
+"label": "6×2 六帮",
+"team_sizes": [2, 2, 2, 2, 2, 2],
+"total_actors": 12
+}, {
+"desc": "十人雾港暗影狩猎",
+"faction_count": 2,
+"id": &"mh_ffa10",
+"is_ffa": true,
+"label": "10人混战",
+"team_sizes": [],
+"total_actors": 10
+}])
+spawn_zones = Array[Dictionary]([{
+"capacity": 8,
+"center": Vector2(-19, 0),
+"id": &"mh_west",
+"label": "西码头",
+"points": [Vector2(-19, -8.4), Vector2(-19, -6), Vector2(-19, -3.6), Vector2(-19, -1.2), Vector2(-19, 1.2), Vector2(-19, 3.6), Vector2(-19, 6), Vector2(-19, 8.4)]
+}, {
+"capacity": 4,
+"center": Vector2(-7.8, -16.2),
+"id": &"mh_nw",
+"label": "西北茶屋",
+"points": [Vector2(-11, -16.2), Vector2(-8.6, -16.2), Vector2(-6.2, -16.2), Vector2(-3.8, -16.2)]
+}, {
+"capacity": 4,
+"center": Vector2(7.8, -16.2),
+"id": &"mh_ne",
+"label": "东北茶屋",
+"points": [Vector2(3.8, -16.2), Vector2(6.2, -16.2), Vector2(8.6, -16.2), Vector2(11, -16.2)]
+}, {
+"capacity": 8,
+"center": Vector2(19, 0),
+"id": &"mh_east",
+"label": "东码头",
+"points": [Vector2(19, 8.4), Vector2(19, 6), Vector2(19, 3.6), Vector2(19, 1.2), Vector2(19, -1.2), Vector2(19, -3.6), Vector2(19, -6), Vector2(19, -8.4)]
+}, {
+"capacity": 4,
+"center": Vector2(7.8, 16.2),
+"id": &"mh_se",
+"label": "东南茶屋",
+"points": [Vector2(11, 16.2), Vector2(8.6, 16.2), Vector2(6.2, 16.2), Vector2(3.8, 16.2)]
+}, {
+"capacity": 4,
+"center": Vector2(-7.8, 16.2),
+"id": &"mh_sw",
+"label": "西南茶屋",
+"points": [Vector2(-3.8, 16.2), Vector2(-6.2, 16.2), Vector2(-8.6, 16.2), Vector2(-11, 16.2)]
+}])
+ffa_spawn_points = Array[Vector2]([Vector2(-19, 0), Vector2(19, 0), Vector2(-20.2, -16.2), Vector2(20.2, 16.2), Vector2(20.2, -16.2), Vector2(-20.2, 16.2), Vector2(-4.8, -16.2), Vector2(4.8, 16.2), Vector2(4.8, -16.2), Vector2(-4.8, 16.2)])
+min_spawn_spacing = 1.25
+spawn_los_safe_distance = 13.5
+spawn_a = Vector2(-19.2, 0)
+spawn_b = Vector2(19.2, 0)
+altar_radius = 3.2
+obstacles = Array[Dictionary]([{
+"center": Vector2(-15.2, 0),
+"id": &"mh_row_w",
+"kind": &"screen",
+"reflective": false,
+"size": Vector2(1.2, 23)
+}, {
+"center": Vector2(15.2, 0),
+"id": &"mh_row_e",
+"kind": &"screen",
+"reflective": false,
+"size": Vector2(1.2, 23)
+}, {
+"center": Vector2(-8.2, -13.2),
+"id": &"mh_house_nw",
+"kind": &"screen",
+"reflective": false,
+"size": Vector2(8.6, 1)
+}, {
+"center": Vector2(8.2, 13.2),
+"id": &"mh_house_se",
+"kind": &"screen",
+"reflective": false,
+"size": Vector2(8.6, 1)
+}, {
+"center": Vector2(8.2, -13.2),
+"id": &"mh_house_ne",
+"kind": &"screen",
+"reflective": false,
+"size": Vector2(8.6, 1)
+}, {
+"center": Vector2(-8.2, 13.2),
+"id": &"mh_house_sw",
+"kind": &"screen",
+"reflective": false,
+"size": Vector2(8.6, 1)
+}, {
+"center": Vector2(0, -16.4),
+"id": &"mh_div_n",
+"kind": &"screen",
+"reflective": false,
+"size": Vector2(0.9, 4.6)
+}, {
+"center": Vector2(0, 16.4),
+"id": &"mh_div_s",
+"kind": &"screen",
+"reflective": false,
+"size": Vector2(0.9, 4.6)
+}, {
+"center": Vector2(-6.8, -4.6),
+"id": &"mh_pil_nw",
+"kind": &"pillar",
+"reflective": true,
+"size": Vector2(1.6, 1.6)
+}, {
+"center": Vector2(6.8, 4.6),
+"id": &"mh_pil_se",
+"kind": &"pillar",
+"reflective": true,
+"size": Vector2(1.6, 1.6)
+}, {
+"center": Vector2(6.8, -4.6),
+"id": &"mh_pil_ne",
+"kind": &"pillar",
+"reflective": true,
+"size": Vector2(1.6, 1.6)
+}, {
+"center": Vector2(-6.8, 4.6),
+"id": &"mh_pil_sw",
+"kind": &"pillar",
+"reflective": true,
+"size": Vector2(1.6, 1.6)
+}])
+water_zones = Array[Dictionary]([{
+"center": Vector2(0, -7.8),
+"id": &"mh_canal_n",
+"kind": &"river_bay",
+"size": Vector2(4.2, 7.6)
+}, {
+"center": Vector2(0, 7.8),
+"id": &"mh_canal_s",
+"kind": &"river_bay",
+"size": Vector2(4.2, 7.6)
+}])
+item_spawn_points = Array[Dictionary]([{
+"label": "中央石桥",
+"pos": Vector2(0, 0)
+}, {
+"label": "北运河桥",
+"pos": Vector2(0, -13.2)
+}, {
+"label": "南运河桥",
+"pos": Vector2(0, 13.2)
+}, {
+"label": "西市芦岸",
+"pos": Vector2(-10.8, 0)
+}, {
+"label": "东市芦岸",
+"pos": Vector2(10.8, 0)
+}])
+patrol_points = Array[Vector2]([Vector2(0, 0), Vector2(0, -13.2), Vector2(0, 13.2), Vector2(-10.8, 0), Vector2(10.8, 0), Vector2(-11, -6.2), Vector2(11, 6.2), Vector2(11, -6.2), Vector2(-11, 6.2)])
+sight_occluders = Array[Dictionary]([{
+"angle": 0.0,
+"center": Vector2(-11, -6.2),
+"id": &"mh_curt_nw",
+"kind": &"curtain",
+"mode": &"curtain",
+"radius": 2.1,
+"shape": &"box",
+"size": Vector2(4.2, 0.52)
+}, {
+"angle": 0.0,
+"center": Vector2(11, 6.2),
+"id": &"mh_curt_se",
+"kind": &"curtain",
+"mode": &"curtain",
+"radius": 2.1,
+"shape": &"box",
+"size": Vector2(4.2, 0.52)
+}, {
+"angle": 0.0,
+"center": Vector2(11, -6.2),
+"id": &"mh_curt_ne",
+"kind": &"curtain",
+"mode": &"curtain",
+"radius": 2.1,
+"shape": &"box",
+"size": Vector2(4.2, 0.52)
+}, {
+"angle": 0.0,
+"center": Vector2(-11, 6.2),
+"id": &"mh_curt_sw",
+"kind": &"curtain",
+"mode": &"curtain",
+"radius": 2.1,
+"shape": &"box",
+"size": Vector2(4.2, 0.52)
+}, {
+"angle": 1.5707963267948966,
+"center": Vector2(0, -13.2),
+"id": &"mh_shide_n",
+"kind": &"shide_rope",
+"mode": &"curtain",
+"radius": 1.9,
+"shape": &"box",
+"size": Vector2(0.55, 3.8)
+}, {
+"angle": 1.5707963267948966,
+"center": Vector2(0, 13.2),
+"id": &"mh_shide_s",
+"kind": &"shide_rope",
+"mode": &"curtain",
+"radius": 1.9,
+"shape": &"box",
+"size": Vector2(0.55, 3.8)
+}, {
+"angle": 0.0,
+"center": Vector2(-4.8, -9.2),
+"id": &"mh_willow_nw",
+"kind": &"weeping_willow",
+"mode": &"curtain",
+"radius": 2.0,
+"shape": &"circle",
+"size": Vector2(4, 4)
+}, {
+"angle": 0.0,
+"center": Vector2(4.8, 9.2),
+"id": &"mh_willow_se",
+"kind": &"weeping_willow",
+"mode": &"curtain",
+"radius": 2.0,
+"shape": &"circle",
+"size": Vector2(4, 4)
+}, {
+"angle": 0.0,
+"center": Vector2(4.8, -9.2),
+"id": &"mh_willow_ne",
+"kind": &"weeping_willow",
+"mode": &"curtain",
+"radius": 2.0,
+"shape": &"circle",
+"size": Vector2(4, 4)
+}, {
+"angle": 0.0,
+"center": Vector2(-4.8, 9.2),
+"id": &"mh_willow_sw",
+"kind": &"weeping_willow",
+"mode": &"curtain",
+"radius": 2.0,
+"shape": &"circle",
+"size": Vector2(4, 4)
+}, {
+"angle": 0.0,
+"center": Vector2(-10.8, 0),
+"id": &"mh_reed_w",
+"kind": &"reed_patch",
+"mode": &"brush",
+"radius": 2.1,
+"shape": &"circle",
+"size": Vector2(4.2, 4.2)
+}, {
+"angle": 0.0,
+"center": Vector2(10.8, 0),
+"id": &"mh_reed_e",
+"kind": &"reed_patch",
+"mode": &"brush",
+"radius": 2.1,
+"shape": &"circle",
+"size": Vector2(4.2, 4.2)
+}, {
+"angle": 0.0,
+"center": Vector2(-11.4, -10),
+"id": &"mh_sak_nw",
+"kind": &"sakura_bush",
+"mode": &"brush",
+"radius": 1.8,
+"shape": &"circle",
+"size": Vector2(3.6, 3.6)
+}, {
+"angle": 0.0,
+"center": Vector2(11.4, 10),
+"id": &"mh_sak_se",
+"kind": &"sakura_bush",
+"mode": &"brush",
+"radius": 1.8,
+"shape": &"circle",
+"size": Vector2(3.6, 3.6)
+}, {
+"angle": 0.0,
+"center": Vector2(11.4, -10),
+"id": &"mh_sak_ne",
+"kind": &"sakura_bush",
+"mode": &"brush",
+"radius": 1.8,
+"shape": &"circle",
+"size": Vector2(3.6, 3.6)
+}, {
+"angle": 0.0,
+"center": Vector2(-11.4, 10),
+"id": &"mh_sak_sw",
+"kind": &"sakura_bush",
+"mode": &"brush",
+"radius": 1.8,
+"shape": &"circle",
+"size": Vector2(3.6, 3.6)
+}])
+ambient_triggers = Array[Dictionary]([{
+"center": Vector2(-11, -6.2),
+"id": &"mh_chime_nw",
+"kind": &"wind_chime",
+"radius": 1.5
+}, {
+"center": Vector2(11, 6.2),
+"id": &"mh_chime_se",
+"kind": &"wind_chime",
+"radius": 1.5
+}, {
+"center": Vector2(11, -6.2),
+"id": &"mh_chime_ne",
+"kind": &"wind_chime",
+"radius": 1.5
+}, {
+"center": Vector2(-11, 6.2),
+"id": &"mh_chime_sw",
+"kind": &"wind_chime",
+"radius": 1.5
+}, {
+"center": Vector2(-6.6, 0),
+"id": &"mh_pud_w",
+"kind": &"shallow_puddle",
+"radius": 1.8
+}, {
+"center": Vector2(6.6, 0),
+"id": &"mh_pud_e",
+"kind": &"shallow_puddle",
+"radius": 1.8
+}, {
+"center": Vector2(0, -13.2),
+"id": &"mh_pud_n",
+"kind": &"shallow_puddle",
+"radius": 1.6
+}, {
+"center": Vector2(0, 13.2),
+"id": &"mh_pud_s",
+"kind": &"shallow_puddle",
+"radius": 1.6
+}, {
+"center": Vector2(-4.8, -9.2),
+"id": &"mh_ff_w",
+"kind": &"firefly_swarm",
+"radius": 2.0
+}, {
+"center": Vector2(4.8, 9.2),
+"id": &"mh_ff_e",
+"kind": &"firefly_swarm",
+"radius": 2.0
+}])
